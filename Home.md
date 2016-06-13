@@ -10,7 +10,6 @@ Book
  - chapter: looking inside neural nets
  - chapter: deepdream
  - chapter: style transfer
- --------
  - draft: recurrent neural nets
  - draft: t-SNE / unsupervised
  - draft: generative models
@@ -19,7 +18,29 @@ Book
  - draft: ethics
 
 Guides
+ - wekinator examples
+ - start collecting contributions
 
 Demos
+ - forward pass 
+ - weights visualization 
+ - confusion matrices
+ - t-SNE viewer
 
 ofx-ML4A
+ - OF distribution + relevant addons
+ - examples + templates
+   - real-time classifier/regression
+   - convnet osc image classifier
+   - tensorflow models
+   - gesture recognition
+
+@ml4a_
+ - start tweeting
+   - ML news / current events
+   - artworks
+   - new content from the book
+   - backlog of links
+
+Misc
+ - translation framework
