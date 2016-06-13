@@ -20,6 +20,14 @@ Book
 Guides
  - wekinator examples
  - start collecting contributions
+ - fundamentals
+ - simple neural networks
+ - convolutional neural networks
+ - recurrent neural nteworks
+ - word2vec
+ - generative adversarial models
+ - q learning
+ - deep q networks
 
 Demos
  - forward pass 
